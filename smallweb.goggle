@@ -321,6 +321,7 @@ $boost=3,site=feeds.feedburner.com
 $boost=3,site=feeds.feedburner.com
 $boost=3,site=feeds.feedburner.com
 $boost=3,site=feeds.feedburner.com
+$boost=3,site=feeds.feedburner.com
 $boost=3,site=feeds.finertech.com
 $boost=3,site=feeds.fosketts.net
 $boost=3,site=feeds.fosketts.net
@@ -1751,6 +1752,7 @@ $boost=3,site=adrianroselli.com
 $boost=3,site=adrianrubio.org
 $boost=3,site=adriansieber.com
 $boost=3,site=adrianthomas.com
+$boost=3,site=adriarubio.bearblog.dev
 $boost=3,site=adriengonin.com
 $boost=3,site=adriennemareebrown.net
 $boost=3,site=adrienplazas.com
@@ -1869,6 +1871,7 @@ $boost=3,site=aggronaut.com
 $boost=3,site=agileek.github.io
 $boost=3,site=agilelisa.com
 $boost=3,site=agileotter.blogspot.com
+$boost=3,site=agileotter.dev
 $boost=3,site=agilewarrior.wordpress.com
 $boost=3,site=agingcoder.com
 $boost=3,site=aginggamer.net
@@ -2821,6 +2824,7 @@ $boost=3,site=andeers.com
 $boost=3,site=anderegg.ca
 $boost=3,site=anders.conbere.org
 $boost=3,site=anders.logg.org
+$boost=3,site=anderskristiansen.com
 $boost=3,site=andersmurphy.com
 $boost=3,site=andersnoren.se
 $boost=3,site=anderson.bearblog.dev
@@ -2978,6 +2982,7 @@ $boost=3,site=andrewwalpole.com
 $boost=3,site=andrewwegner.com
 $boost=3,site=andrewwippler.com
 $boost=3,site=andrewwoodward.net
+$boost=3,site=andrewxhill.com
 $boost=3,site=andrewzah.com
 $boost=3,site=andrewzammit.org
 $boost=3,site=andreybleme.com
@@ -4450,6 +4455,7 @@ $boost=3,site=becca.ooo
 $boost=3,site=beccais.online
 $boost=3,site=beckchris.com
 $boost=3,site=becker.so
+$boost=3,site=becker.wales
 $boost=3,site=beckham.nz
 $boost=3,site=beckyances.net
 $boost=3,site=beckymiller.co.uk
@@ -4581,6 +4587,7 @@ $boost=3,site=bendaubney.com
 $boost=3,site=bendauphinee.com
 $boost=3,site=bendodson.com
 $boost=3,site=bendrath.blogspot.com
+$boost=3,site=benedictide.com
 $boost=3,site=benedmunds.com
 $boost=3,site=benenewton.com
 $boost=3,site=benergize.com
@@ -5299,6 +5306,7 @@ $boost=3,site=blog.arribasail.com
 $boost=3,site=blog.arrowtype.com
 $boost=3,site=blog.artaj.online
 $boost=3,site=blog.arusekk.pl
+$boost=3,site=blog.arv.tools
 $boost=3,site=blog.asciitweezers.com
 $boost=3,site=blog.asie.pl
 $boost=3,site=blog.asonix.dog
@@ -6183,6 +6191,7 @@ $boost=3,site=blog.jeffsmits.net
 $boost=3,site=blog.jeffterrace.com
 $boost=3,site=blog.jellesmeets.nl
 $boost=3,site=blog.jenningsga.com
+$boost=3,site=blog.jessedyer.org
 $boost=3,site=blog.jessfraz.com
 $boost=3,site=blog.jessriedel.com
 $boost=3,site=blog.jez.io
@@ -6537,6 +6546,7 @@ $boost=3,site=blog.maxrudberg.com
 $boost=3,site=blog.mayer.tv
 $boost=3,site=blog.mbirth.uk
 $boost=3,site=blog.mbrt.dev
+$boost=3,site=blog.mbwarez.dk
 $boost=3,site=blog.mcchristie.com
 $boost=3,site=blog.meadowhawk.xyz
 $boost=3,site=blog.meadsteve.dev
@@ -6723,6 +6733,7 @@ $boost=3,site=blog.nspawn.org
 $boost=3,site=blog.nsrun.io
 $boost=3,site=blog.nuclearsecrecy.com
 $boost=3,site=blog.nukemberg.com
+$boost=3,site=blog.nullvoid.me
 $boost=3,site=blog.numilani.me
 $boost=3,site=blog.numou.net
 $boost=3,site=blog.nutts.org
@@ -7776,6 +7787,7 @@ $boost=3,site=boehs.org
 $boost=3,site=boerman.dev
 $boost=3,site=boffosocko.com
 $boost=3,site=bofh.org.uk
+$boost=3,site=bogas04.fyi
 $boost=3,site=bogbrainart.bearblog.dev
 $boost=3,site=bogdan.nimblex.net
 $boost=3,site=bogdanberg.com
@@ -7907,6 +7919,7 @@ $boost=3,site=bounga.org
 $boost=3,site=bour.ch
 $boost=3,site=bourbondiablo.bearblog.dev
 $boost=3,site=bousbous.com
+$boost=3,site=boutho.rs
 $boost=3,site=bowblog.com
 $boost=3,site=bower.sh
 $boost=3,site=bowerbyte.com
@@ -8449,6 +8462,7 @@ $boost=3,site=bvisness.me
 $boost=3,site=bvsveera.bearblog.dev
 $boost=3,site=bvsveera.net
 $boost=3,site=bw.bearblog.dev
+$boost=3,site=bwc9876.dev
 $boost=3,site=bweller.me
 $boost=3,site=bwiggs.com
 $boost=3,site=bx.bearblog.dev
@@ -8847,6 +8861,7 @@ $boost=3,site=cassiel.com
 $boost=3,site=cassiel.pika.page
 $boost=3,site=cassiterite.bearblog.dev
 $boost=3,site=cassmorriswrites.com
+$boost=3,site=castastrophe.blog
 $boost=3,site=castle-engine.io
 $boost=3,site=castorisdead.xyz
 $boost=3,site=castrokhwela.co.za
@@ -9449,6 +9464,7 @@ $boost=3,site=chromamine.com
 $boost=3,site=chromeballincident.blogspot.com
 $boost=3,site=chromic.org
 $boost=3,site=chronicles.bearblog.dev
+$boost=3,site=chronicles.mad-scientist.club
 $boost=3,site=chrono.se
 $boost=3,site=chronosaur.us
 $boost=3,site=chronosynth.com
@@ -11739,6 +11755,7 @@ $boost=3,site=devon.lol
 $boost=3,site=devon.postach.io
 $boost=3,site=devonallie.ca
 $boost=3,site=devondundee.com
+$boost=3,site=devonestes.com
 $boost=3,site=devops.nz
 $boost=3,site=devopsian.net
 $boost=3,site=devopsjournal.io
@@ -11924,6 +11941,7 @@ $boost=3,site=dillonshook.com
 $boost=3,site=dilluti0n.com
 $boost=3,site=dim13.org
 $boost=3,site=dima.fi
+$boost=3,site=dima.zhlobo.net
 $boost=3,site=dimaor.com
 $boost=3,site=dimatimofeev.com
 $boost=3,site=dimden.dev
@@ -12163,6 +12181,7 @@ $boost=3,site=docs.oldmartijntje.nl
 $boost=3,site=docs.script-lang.org
 $boost=3,site=docsbydesign.com
 $boost=3,site=docsgoblin.com
+$boost=3,site=docshock.studio
 $boost=3,site=docthisway.com
 $boost=3,site=doctordizzy.space
 $boost=3,site=doctorzamalek2.wordpress.com
@@ -12652,6 +12671,7 @@ $boost=3,site=dwf.bigpencil.net
 $boost=3,site=dwf.dev
 $boost=3,site=dwf.dev
 $boost=3,site=dwightsilverman.com
+$boost=3,site=dwm.me.uk
 $boost=3,site=dwmw.wordpress.com
 $boost=3,site=dwrodri.gitlab.io
 $boost=3,site=dwyer.co.za
@@ -12780,6 +12800,7 @@ $boost=3,site=eccentric-nucleus.tumblr.com
 $boost=3,site=eccentric.dk
 $boost=3,site=echasnovski.com
 $boost=3,site=echen.io
+$boost=3,site=echo.ls
 $boost=3,site=echobehind.wordpress.com
 $boost=3,site=echoesofsomewhere.com
 $boost=3,site=echolevel.co.uk
@@ -13477,6 +13498,7 @@ $boost=3,site=erik.wiffin.com
 $boost=3,site=erika.bearblog.dev
 $boost=3,site=erikabarker.ai
 $boost=3,site=erikbern.com
+$boost=3,site=erikbethke.com
 $boost=3,site=erikcraddock.me
 $boost=3,site=erikdarling.com
 $boost=3,site=erikej.github.io
@@ -13540,6 +13562,7 @@ $boost=3,site=es617.dev
 $boost=3,site=es617.dev
 $boost=3,site=esafev.com
 $boost=3,site=esben.jp
+$boost=3,site=escandescenze.github.io
 $boost=3,site=escapeadulthood.com
 $boost=3,site=escaping-expectations.com
 $boost=3,site=eschatologist.net
@@ -13674,6 +13697,7 @@ $boost=3,site=evanxmerz.com
 $boost=3,site=evbogue.com
 $boost=3,site=evcricketenergy.wordpress.com
 $boost=3,site=evcurvefuturist.com
+$boost=3,site=evdemon.org
 $boost=3,site=eve.gd
 $boost=3,site=evehibi.nekoweb.org
 $boost=3,site=evencleveland.blogspot.com
@@ -13778,6 +13802,7 @@ $boost=3,site=existslowly.bearblog.dev
 $boost=3,site=exit78.com
 $boost=3,site=exitmusic.world
 $boost=3,site=exo.pm
+$boost=3,site=exogenous.bearblog.dev
 $boost=3,site=exomonstruo.net
 $boost=3,site=expandingawareness.org
 $boost=3,site=expatriotic.me
@@ -15468,6 +15493,7 @@ $boost=3,site=goldsborough.io
 $boost=3,site=goldstein.lol
 $boost=3,site=golfdeltapapa.blog
 $boost=3,site=golikehellmachine.com
+$boost=3,site=gollyhat.ch
 $boost=3,site=gom.bearblog.dev
 $boost=3,site=gomakethings.com
 $boost=3,site=gomargin.app
@@ -16048,6 +16074,7 @@ $boost=3,site=handwaving.github.io
 $boost=3,site=handybobsolar.wordpress.com
 $boost=3,site=hanez.org
 $boost=3,site=hangyuan.xyz
+$boost=3,site=hanki.bearblog.dev
 $boost=3,site=hanki.dev
 $boost=3,site=hankthemason.com
 $boost=3,site=hannah.bearblog.dev
@@ -16520,6 +16547,7 @@ $boost=3,site=hillel.dev
 $boost=3,site=hillenius.net
 $boost=3,site=hiltmon.com
 $boost=3,site=hilton.org.uk
+$boost=3,site=himanshikalra.com
 $boost=3,site=himeshp.blogspot.com
 $boost=3,site=himwant.org
 $boost=3,site=himynameisoleg.com
@@ -16771,6 +16799,7 @@ $boost=3,site=hth.is
 $boost=3,site=hthabet.com
 $boost=3,site=html-chunder.neocities.org
 $boost=3,site=html-css-tip-of-the-week.netlify.app
+$boost=3,site=html-in-canvas.page
 $boost=3,site=html5accessibility.com
 $boost=3,site=htmlcssjavascript.com
 $boost=3,site=htmledit.io
@@ -17150,6 +17179,7 @@ $boost=3,site=iheartrss.com
 $boost=3,site=ihnatko.com
 $boost=3,site=ihnatz.github.io
 $boost=3,site=ihsaanp.com
+$boost=3,site=ii4gsp.github.io
 $boost=3,site=iim-lucknow-ipmx.bearblog.dev
 $boost=3,site=iio.ie
 $boost=3,site=iiro.dev
@@ -21202,6 +21232,7 @@ $boost=3,site=learncloudnative.com
 $boost=3,site=learnerncoffee.wordpress.com
 $boost=3,site=learnersbucket.com
 $boost=3,site=learnhowtolearn.org
+$boost=3,site=learningfromloss.org
 $boost=3,site=learningfrommymistakesenglish.blogspot.com
 $boost=3,site=learningloop.io
 $boost=3,site=learningtheartofelectronics.com
@@ -22363,6 +22394,7 @@ $boost=3,site=mafipulation.org
 $boost=3,site=magamig.github.io
 $boost=3,site=magarcia.io
 $boost=3,site=magdahavas.com
+$boost=3,site=magdalenasdigest.com
 $boost=3,site=maged.com
 $boost=3,site=mageewrites.com
 $boost=3,site=magforum.wordpress.com
@@ -23332,6 +23364,7 @@ $boost=3,site=maziriansgarden.blogspot.com
 $boost=3,site=mazyod.com
 $boost=3,site=mazzo.li
 $boost=3,site=mb.esamecar.net
+$boost=3,site=mbaranr.bearblog.dev
 $boost=3,site=mbaurin.com
 $boost=3,site=mbbroberg.fun
 $boost=3,site=mbernste.github.io
@@ -25862,6 +25895,7 @@ $boost=3,site=norselandsrock.com
 $boost=3,site=northerlyy.tumblr.com
 $boost=3,site=northernfolkarchive.pagecord.com
 $boost=3,site=northernreader.wordpress.com
+$boost=3,site=northfordmaggie.blogspot.com
 $boost=3,site=northwildkitchen.com
 $boost=3,site=nortrup.dev
 $boost=3,site=nortyspock.github.io
@@ -26871,6 +26905,7 @@ $boost=3,site=oxplot.com
 $boost=3,site=oyam.ca
 $boost=3,site=oyaswmi.net
 $boost=3,site=oylenshpeegul.gitlab.io
+$boost=3,site=oypster.org
 $boost=3,site=oyster.pckt.blog
 $boost=3,site=oysterfares.com
 $boost=3,site=oytun.org
@@ -27971,6 +28006,7 @@ $boost=3,site=pointinthecloud.com
 $boost=3,site=pointlessramblings.com
 $boost=3,site=pointsforpilots.blogspot.com
 $boost=3,site=pointsofdeparture.bearblog.dev
+$boost=3,site=poisonandoak.wordpress.com
 $boost=3,site=poker-ai.org
 $boost=3,site=polarhive.net
 $boost=3,site=polarity.me
@@ -28144,6 +28180,7 @@ $boost=3,site=prakhesar.bearblog.dev
 $boost=3,site=prameshbajra.com
 $boost=3,site=pramodith.github.io
 $boost=3,site=pranavhivarekar.com
+$boost=3,site=pranavmishra.app
 $boost=3,site=pranay01.com
 $boost=3,site=praneet.sh
 $boost=3,site=pranitha.dev
@@ -28419,6 +28456,7 @@ $boost=3,site=pumpkinperson.com
 $boost=3,site=pumpkintravels.bearblog.dev
 $boost=3,site=pumpkintravels.uk
 $boost=3,site=punchagan.muse-amuse.in
+$boost=3,site=punchboard.co.uk
 $boost=3,site=punits.dev
 $boost=3,site=punk77.co.uk
 $boost=3,site=punkeinfilm.blogspot.com
@@ -28892,6 +28930,7 @@ $boost=3,site=rashitamehta.hashnode.dev
 $boost=3,site=rask.dk
 $boost=3,site=raskell.io
 $boost=3,site=rasmus.ahtava.com
+$boost=3,site=rasmusnes.com
 $boost=3,site=rasmusp.com
 $boost=3,site=raspstephan.github.io
 $boost=3,site=rasque.bearblog.dev
@@ -29085,6 +29124,7 @@ $boost=3,site=rebeccaluncan.com
 $boost=3,site=rebeccatoh.pika.page
 $boost=3,site=rebeccaweekly.com
 $boost=3,site=rebeccawilliams.info
+$boost=3,site=rebelhealth.com
 $boost=3,site=rebellion.home.blog
 $boost=3,site=rebelsguidetopm.com
 $boost=3,site=rec98.nmlgc.net
@@ -29152,6 +29192,7 @@ $boost=3,site=reedwrite.org
 $boost=3,site=reedybear.bearblog.dev
 $boost=3,site=reelsf.com
 $boost=3,site=reesamarris.bearblog.dev
+$boost=3,site=reese.ovine.xyz
 $boost=3,site=reeseappalachiantrail.bearblog.dev
 $boost=3,site=reeserichardson.blog
 $boost=3,site=reesethetheco.bearblog.dev
@@ -29646,6 +29687,7 @@ $boost=3,site=rob.crabapples.net
 $boost=3,site=rob.leaflet.pub
 $boost=3,site=rob.sh
 $boost=3,site=robbiethewagner.dev
+$boost=3,site=robbiewmthompson.com
 $boost=3,site=robbmob.com
 $boost=3,site=robbowen.digital
 $boost=3,site=robbyonrails.com
@@ -30020,6 +30062,7 @@ $boost=3,site=rpc3.dev
 $boost=3,site=rpep.dev
 $boost=3,site=rpgbdsm.bearblog.dev
 $boost=3,site=rpgideas.com
+$boost=3,site=rpgs.wtf
 $boost=3,site=rpl.bearblog.dev
 $boost=3,site=rpmlifeinanalog.com
 $boost=3,site=rpstranslations.wordpress.com
@@ -30422,6 +30465,7 @@ $boost=3,site=salman.io
 $boost=3,site=salmg.net
 $boost=3,site=sals.place
 $boost=3,site=saltandstatic.bearblog.dev
+$boost=3,site=saltedcaramelgames.com
 $boost=3,site=saltmarsh.bearblog.dev
 $boost=3,site=saltysquid.bearblog.dev
 $boost=3,site=salutemmundo.wordpress.com
@@ -30587,6 +30631,7 @@ $boost=3,site=sangarshanan.com
 $boost=3,site=sanginthemembrane.bearblog.dev
 $boost=3,site=sangsara.net
 $boost=3,site=sanguineroyal.com
+$boost=3,site=sanine.net
 $boost=3,site=sanixdk.xyz
 $boost=3,site=sanj.ink
 $boost=3,site=sanjanah.wordpress.com
@@ -31807,6 +31852,7 @@ $boost=3,site=sio.mataroa.blog
 $boost=3,site=siobhan.bearblog.dev
 $boost=3,site=sioni.web.cern.ch
 $boost=3,site=sionwilliams.com
+$boost=3,site=sipacid.com
 $boost=3,site=sipp.is
 $boost=3,site=sippey.com
 $boost=3,site=siqueira.tech
@@ -33385,6 +33431,7 @@ $boost=3,site=tailrecursion.com
 $boost=3,site=taingram.org
 $boost=3,site=taint.org
 $boost=3,site=tairasim.com
+$boost=3,site=taisho.design
 $boost=3,site=taj.im
 $boost=3,site=take.surf
 $boost=3,site=take.town
@@ -33463,6 +33510,7 @@ $boost=3,site=tansanrao.com
 $boost=3,site=tanso.net
 $boost=3,site=tante.cc
 $boost=3,site=tantek.com
+$boost=3,site=tanvibhakta.in
 $boost=3,site=tanx.net
 $boost=3,site=tanyacnoel.com
 $boost=3,site=tanyaverma.sh
@@ -33574,6 +33622,7 @@ $boost=3,site=tearoom.earth
 $boost=3,site=tearsbeforebed.bearblog.dev
 $boost=3,site=teasquirrel.com
 $boost=3,site=tebibyte.media
+$boost=3,site=tebrun.io
 $boost=3,site=tech-absurdist.neocities.org
 $boost=3,site=tech-couch.com
 $boost=3,site=tech-lessons.in
@@ -34965,6 +35014,7 @@ $boost=3,site=tiotags.gitlab.io
 $boost=3,site=tippybits.com
 $boost=3,site=tipswatch.com
 $boost=3,site=tiramisu.bearblog.dev
+$boost=3,site=tirania.org
 $boost=3,site=tirkarthi.github.io
 $boost=3,site=tishtoshtesh.wordpress.com
 $boost=3,site=tisiphone.net
@@ -35823,6 +35873,7 @@ $boost=3,site=undevoted.org
 $boost=3,site=undina.com
 $boost=3,site=uneasymoney.com
 $boost=3,site=unencumberedbyfacts.com
+$boost=3,site=unexist.blog
 $boost=3,site=unexpected.quest
 $boost=3,site=unfashionable.blog
 $boost=3,site=unfinished.bike
@@ -37475,7 +37526,6 @@ $boost=3,site=www.15billiondollarcase.com
 $boost=3,site=www.1a-insec.net
 $boost=3,site=www.1thingaweek.com
 $boost=3,site=www.21-lessons.com
-$boost=3,site=www.21stcentech.com
 $boost=3,site=www.22decembre.eu
 $boost=3,site=www.3-16am.co.uk
 $boost=3,site=www.3delement.com
@@ -38221,6 +38271,7 @@ $boost=3,site=www.blog.radiator.debacle.us
 $boost=3,site=www.blog.rekahsoft.ca
 $boost=3,site=www.blogbyben.com
 $boost=3,site=www.blogetcetera.com
+$boost=3,site=www.blogger.com
 $boost=3,site=www.blogger.com
 $boost=3,site=www.blogger.com
 $boost=3,site=www.blogger.com
@@ -39048,6 +39099,7 @@ $boost=3,site=www.deepakg.com
 $boost=3,site=www.deepcapture.com
 $boost=3,site=www.deepexploration.org
 $boost=3,site=www.deepfates.com
+$boost=3,site=www.deepfocusreview.com
 $boost=3,site=www.deepshankaryadav.net
 $boost=3,site=www.deepsouthventures.com
 $boost=3,site=www.deeptikannapan.com
@@ -40202,6 +40254,7 @@ $boost=3,site=www.indianpunchline.com
 $boost=3,site=www.indieauto.org
 $boost=3,site=www.indigo-k.com
 $boost=3,site=www.indragie.com
+$boost=3,site=www.ines-panker.com
 $boost=3,site=www.inextenso.dev
 $boost=3,site=www.inference.vc
 $boost=3,site=www.inferterra.com
@@ -41603,6 +41656,7 @@ $boost=3,site=www.militarydisneytips.com
 $boost=3,site=www.millionaireeducator.com
 $boost=3,site=www.millionsofdeadbots.com
 $boost=3,site=www.miltonline.com
+$boost=3,site=www.mimar.rs
 $boost=3,site=www.minaguli.com
 $boost=3,site=www.mindflash.org
 $boost=3,site=www.mindfruit.co.uk
@@ -44706,6 +44760,7 @@ $boost=3,site=yumechi.jp
 $boost=3,site=yumeoi.skin
 $boost=3,site=yummy-iceland.blogspot.com
 $boost=3,site=yuna0x0.com
+$boost=3,site=yuni.bearblog.dev
 $boost=3,site=yunzi.co.uk
 $boost=3,site=yuri.is
 $boost=3,site=yurichev.com
