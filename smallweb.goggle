@@ -28,9 +28,6 @@ $discard
 ! OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 ! SOFTWARE.
 
-$boost=3,site=rupertarzeian.com
-$boost=3,site=grindliife.com
-$boost=3,site=justinsloan.com
 $boost=3,site=0x80.pl
 $boost=3,site=200sc.dev
 $boost=3,site=3d.laboratorium.net
@@ -446,6 +443,7 @@ $boost=3,site=jrmeyer.github.io
 $boost=3,site=junsun.net
 $boost=3,site=justinangel.net
 $boost=3,site=justinsbarrett.com
+$boost=3,site=justinsloan.com
 $boost=3,site=kadin.sdf-us.org
 $boost=3,site=karlheinzniebuhr.github.io
 $boost=3,site=kathleenallen.net
@@ -2819,6 +2817,7 @@ $boost=3,site=anarc.at
 $boost=3,site=anarchaeopteryx.bearblog.dev
 $boost=3,site=anarchozoe.com
 $boost=3,site=anarsoul.blogspot.com
+$boost=3,site=anaselk.com
 $boost=3,site=anasismail.com
 $boost=3,site=anasmalas.com
 $boost=3,site=anastasiaprotopapa.com
@@ -8315,6 +8314,7 @@ $boost=3,site=brunopaz.dev
 $boost=3,site=brunosabot.dev
 $boost=3,site=brunoscheufler.com
 $boost=3,site=brunty.me
+$boost=3,site=brutaldiablo.com
 $boost=3,site=brutallyhonestmicrostock.com
 $boost=3,site=brutecat.com
 $boost=3,site=bruxy.regnet.cz
@@ -8993,6 +8993,7 @@ $boost=3,site=cedmax.net
 $boost=3,site=cedricvanrompay.fr
 $boost=3,site=cedwards.xyz
 $boost=3,site=ceedon.io
+$boost=3,site=ceegee-viewfromahill.blogspot.com
 $boost=3,site=ceesbos.nl
 $boost=3,site=ceets.vip
 $boost=3,site=cefboud.com
@@ -13065,6 +13066,7 @@ $boost=3,site=el-naschie.net
 $boost=3,site=el-yawd.github.io
 $boost=3,site=el1fe.com
 $boost=3,site=elacrain.com
+$boost=3,site=eladorbach.blogspot.com
 $boost=3,site=elanapearl.github.io
 $boost=3,site=elangocheran.com
 $boost=3,site=elasticveracity.bearblog.dev
@@ -13322,6 +13324,7 @@ $boost=3,site=emygervais.github.io
 $boost=3,site=emzwritez.wordpress.com
 $boost=3,site=en.andros.dev
 $boost=3,site=en.astrian.lol
+$boost=3,site=en.bioerrorlog.work
 $boost=3,site=en.blog.bobh0724.net
 $boost=3,site=en.code-bude.net
 $boost=3,site=en.drumivdumi.com
@@ -15291,6 +15294,7 @@ $boost=3,site=ghostof82.wordpress.com
 $boost=3,site=ghostsigns.co.uk
 $boost=3,site=ghostsofdc.org
 $boost=3,site=ghostweather.com
+$boost=3,site=ghoti.miocevic.com
 $boost=3,site=ghoulnoise.com
 $boost=3,site=ghrelin.bearblog.dev
 $boost=3,site=ghsioux.github.io
@@ -15803,6 +15807,7 @@ $boost=3,site=grimoire.carcano.ch
 $boost=3,site=grimoire.jamesfraze.com
 $boost=3,site=grimridge.net
 $boost=3,site=grimtech.net
+$boost=3,site=grindliife.com
 $boost=3,site=grippyslide.bearblog.dev
 $boost=3,site=grishy.dev
 $boost=3,site=grislyeye.com
@@ -16742,6 +16747,7 @@ $boost=3,site=honeyryderchuck.gitlab.io
 $boost=3,site=hongchao.me
 $boost=3,site=hongkonginvideogames.blogspot.com
 $boost=3,site=hongtaoh.com
+$boost=3,site=hongyu.nl
 $boost=3,site=hongzhangphd.blogspot.com
 $boost=3,site=honie.bearblog.dev
 $boost=3,site=honk.foo
@@ -19227,6 +19233,7 @@ $boost=3,site=jonaskemper.com
 $boost=3,site=jonaslundqvist.net
 $boost=3,site=jonasraskphotography.com
 $boost=3,site=jonasrosland.com
+$boost=3,site=jonasviehweger.github.io
 $boost=3,site=jonathan-frere.com
 $boost=3,site=jonathan.protzenko.fr
 $boost=3,site=jonathan.rico.live
@@ -19855,6 +19862,7 @@ $boost=3,site=justinwelsh.me
 $boost=3,site=justinyee.net
 $boost=3,site=justiz.bearblog.dev
 $boost=3,site=justjensen.co
+$boost=3,site=justkeeptyping.bearblog.dev
 $boost=3,site=justkeeptyping.bearblog.dev
 $boost=3,site=justkev.bearblog.dev
 $boost=3,site=justmarkup.com
@@ -20618,6 +20626,7 @@ $boost=3,site=kleiber.me
 $boost=3,site=kleinfreund.de
 $boost=3,site=klemet.github.io
 $boost=3,site=klevo.sk
+$boost=3,site=kleytoncosta.com
 $boost=3,site=klezvirus.github.io
 $boost=3,site=klimer.eu
 $boost=3,site=klimpty.bearblog.dev
@@ -21089,6 +21098,7 @@ $boost=3,site=landmphone.neocities.org
 $boost=3,site=landreville.blog
 $boost=3,site=lanej.io
 $boost=3,site=lanepushinggames.com
+$boost=3,site=lanesawyer.dev
 $boost=3,site=langkilde.se
 $boost=3,site=langorigami.com
 $boost=3,site=langs.bearblog.dev
@@ -26295,6 +26305,7 @@ $boost=3,site=o526.net
 $boost=3,site=o565.com
 $boost=3,site=o7moon.bearblog.dev
 $boost=3,site=oahusugarcanefn3.blogspot.com
+$boost=3,site=oak.ninja
 $boost=3,site=oakchris1955.eu
 $boost=3,site=oaklandgeology.com
 $boost=3,site=oaklens.art
@@ -29535,6 +29546,7 @@ $boost=3,site=ricardocosteira.dev
 $boost=3,site=ricardodeazambuja.com
 $boost=3,site=ricardodevries.com
 $boost=3,site=ricardolopes.net
+$boost=3,site=riccardobusetti.me
 $boost=3,site=riccardoscalco.it
 $boost=3,site=ricefields.me
 $boost=3,site=rich.blog
@@ -30531,6 +30543,7 @@ $boost=3,site=saiyampathak.com
 $boost=3,site=sajalchoudhary.net
 $boost=3,site=sajalsharma.com
 $boost=3,site=sajarin.com
+$boost=3,site=sajboch.cz
 $boost=3,site=sajithpai.com
 $boost=3,site=saket.me
 $boost=3,site=sakimyto.com
@@ -31477,6 +31490,7 @@ $boost=3,site=shaping.systems
 $boost=3,site=sharanamshah.com
 $boost=3,site=sharathcgeorge.com
 $boost=3,site=sharathdevulapalli.com
+$boost=3,site=sharatnair.com
 $boost=3,site=sharats.dev
 $boost=3,site=sharats.me
 $boost=3,site=sharavananpa.dev
@@ -36340,6 +36354,7 @@ $boost=3,site=velvetlori.cc
 $boost=3,site=velvetshark.com
 $boost=3,site=venado.bearblog.dev
 $boost=3,site=venam.net
+$boost=3,site=venaticorum.name
 $boost=3,site=vendell.online
 $boost=3,site=venetianstories.com
 $boost=3,site=venilnoronha.io
@@ -43990,6 +44005,7 @@ $boost=3,site=www.torgo.com
 $boost=3,site=www.totallyhuman.io
 $boost=3,site=www.totes-legit-notmalware.site
 $boost=3,site=www.toughdev.com
+$boost=3,site=www.toughkraut.com
 $boost=3,site=www.townhistory.org
 $boost=3,site=www.toyboxphilosopher.com
 $boost=3,site=www.tpeczek.com
@@ -44202,6 +44218,7 @@ $boost=3,site=www.visruth.com
 $boost=3,site=www.vitavonni.de
 $boost=3,site=www.vitraag.com
 $boost=3,site=www.vittoriozaccaria.net
+$boost=3,site=www.vivekchopra.com
 $boost=3,site=www.vivekv.info
 $boost=3,site=www.vixalien.com
 $boost=3,site=www.vk7ben.au
@@ -44640,6 +44657,7 @@ $boost=3,site=y9san9.me
 $boost=3,site=yaacoub.github.io
 $boost=3,site=yaaics.blogspot.com
 $boost=3,site=yabirgb.com
+$boost=3,site=yabooknerd.blogspot.com
 $boost=3,site=yachtmollymawk.com
 $boost=3,site=yacin.nadji.us
 $boost=3,site=yacinesellami.com
