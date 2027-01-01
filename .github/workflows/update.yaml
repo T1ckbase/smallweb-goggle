@@ -1,0 +1,53 @@
+name: Update
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 8 * * *'
+
+jobs:
+  update:
+    permissions:
+      contents: write
+
+    if: github.repository == 'T1ckbase/smallweb-goggle'
+
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Set up Deno
+        uses: denoland/setup-deno@v2
+        with:
+          deno-version: ^2
+
+      - name: Build
+        run: deno task build
+
+      - name: Update
+        env:
+          GIT_AUTHOR_NAME: github-actions[bot]
+          GIT_AUTHOR_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
+          GIT_COMMITTER_NAME: github-actions[bot]
+          GIT_COMMITTER_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
+        run: |
+          set -euo pipefail
+
+          if git fetch --depth=1 origin goggle-data 2>/dev/null &&
+            git show FETCH_HEAD:smallweb.goggle | cmp -s - smallweb.goggle; then
+            echo 'No changes to smallweb.goggle'
+            exit 0
+          fi
+
+          git checkout --orphan "goggle-data-$RANDOM"
+          git rm -rf --cached .
+          git add -f smallweb.goggle
+          git commit -m 'chore: update smallweb.goggle'
+          git push --force origin HEAD:refs/heads/goggle-data
+
+          sleep 10
+
+          deno task submit
